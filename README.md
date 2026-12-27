@@ -1,7 +1,7 @@
 # Krikbuzz Live
 Real-time match centre for a simulated cricket match.
 
-Live link: ADD-YOUR-LIVE-URL
+Live link: https://krikbuzz-qw0d.onrender.com
 
 ## Setup
 Needs Node 22.13+.
@@ -29,7 +29,7 @@ Demo-only accounts, created at startup from the environment variables.
 | M3 realtime and replay | Done; 50-client, 1 s target not load-tested |
 | M4 predictions and leaderboard | Done; first over of an innings has only a ~2.5 s window |
 | M5 chat, rate limit, moderation | Done; AI moderation needs an LLM key |
-| M6 commentary and Ask | Done; not yet verified with a real LLM key |
+| M6 commentary and Ask | Done; checked with a live LLM key, free-tier limits apply |
 | M7 product quality | Basic |
 | Contract and unit tests | Not done |
 | G1 Redis, G2 innings summary, bonuses | Not done |
@@ -38,6 +38,6 @@ Demo-only accounts, created at startup from the environment variables.
 - 27 Dec 2026: Claude (Anthropic) generated the server, web client, configuration and docs from the problem statement.
 - Claude ran a smoke test of auth, predictions, chat limits, Ask, admin simulate and WebSocket ordering. It did not cover the browser UI, a real LLM key or scoring after an over.
 - Claude gave setup, testing and Git instructions.
-- My own checks and changes: FILL IN
+- My own checks and changes: I ran the app locally on Windows, pushed it to GitHub, deployed it on Render and, with Claude's help, fixed a missing web page. I tested login, predictions, chat and Ask.
 
 See ARCHITECTURE.md for the design.
